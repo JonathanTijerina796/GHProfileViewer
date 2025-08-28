@@ -9,7 +9,7 @@ import Foundation
 
 // MARK: - Modelo para representar un seguidor de GitHub
 struct Follower: Codable, Identifiable {
-    let id: Int
+    let id: Int                    // ID único del seguidor
     let login: String
     let avatarURL: String
     
