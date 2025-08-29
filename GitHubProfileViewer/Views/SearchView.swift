@@ -101,29 +101,29 @@ struct SearchView: View {
         }
     }
 }
-
 /*
-¿Qué hace esta vista?
-
-🔍 PANTALLA DE BÚSQUEDA:
-- Campo de texto para username
-- Botón que cambia según el estado (normal/cargando)
-- Validación: no permite buscar si está vacío
-
-📱 ESTADOS REACTIVOS:
-- isLoading → muestra spinner en botón
-- errorMessage → muestra alerta automáticamente
-- user → aparece link para ir al perfil
-
-🎨 UX INTELIGENTE:
-- Botón gris si campo vacío
-- Deshabilitado mientras carga
-- Navegación automática cuando hay usuario
-
-🚀 NAVEGACIÓN:
-- NavigationStack para iOS 16+
-- NavigationLink al perfil cuando hay datos
-*/
+ 
+ ¿Qué hace esta vista?
+ 
+ 🔍 PANTALLA DE BÚSQUEDA:
+ - Campo de texto para username
+ - Botón que cambia según el estado (normal/cargando)
+ - Validación: no permite buscar si está vacío
+ 
+ 📱 ESTADOS REACTIVOS:
+ - isLoading → muestra spinner en botón
+ - errorMessage → muestra alerta automáticamente
+ - user → aparece link para ir al perfil
+ 
+ 🎨 UX INTELIGENTE:
+ - Botón gris si campo vacío
+ - Deshabilitado mientras carga
+ - Navegación automática cuando hay usuario
+ 
+ 🚀 NAVEGACIÓN:
+ - NavigationStack para iOS 16+
+ - NavigationLink al perfil cuando hay datos
+ */
 
 // MARK: - Preview para Xcode
 #Preview {
